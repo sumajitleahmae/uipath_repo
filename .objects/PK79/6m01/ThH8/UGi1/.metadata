@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Dataset Download Button",
+  "Description": "Button that downloads the Kaggle dataset from the dataset page",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "UGi1btjcPEmMMhWehS2yzA",
+  "Reference": "bHS72PJso0ypw2U2jnCdCg/UGi1btjcPEmMMhWehS2yzA",
+  "ParentRef": "bHS72PJso0ypw2U2jnCdCg/ThH8vtJuekyAe9T0KR25tA",
+  "Created": "2026-12-07T02:40:46.5911561Z",
+  "Updated": "2026-12-07T02:40:46.5911561Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.7.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

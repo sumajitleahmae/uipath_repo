@@ -1,0 +1,13 @@
+# UiPath generated local state and caches
+.local/
+
+# Common build and IDE output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local OS metadata
+.DS_Store
+Thumbs.db

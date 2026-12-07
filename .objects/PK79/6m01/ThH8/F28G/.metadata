@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Download Dataset As Zip",
+  "Description": "Menu item that downloads the complete Kaggle dataset as a ZIP archive",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "F28G6_c5yk-PGM_t-qlODw",
+  "Reference": "bHS72PJso0ypw2U2jnCdCg/F28G6_c5yk-PGM_t-qlODw",
+  "ParentRef": "bHS72PJso0ypw2U2jnCdCg/ThH8vtJuekyAe9T0KR25tA",
+  "Created": "2026-12-07T03:00:04.8858592Z",
+  "Updated": "2026-12-07T03:00:04.8858592Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.7.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

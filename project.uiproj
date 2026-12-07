@@ -1,0 +1,6 @@
+{
+  "Name": "Exporter_Automation",
+  "ProjectType": "Process",
+  "Description": "An automation that can export data from a website and save it locally in a folder\r\n",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lxRPht07MEOyjXBahCWBhQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1457, 193, 141, 44" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='file_downloadDownload' aria-role='button' tag='BUTTON' type='' class='sc-iJSMbW gPRthR sc-gDpQRe hoOHvN' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='file_downloadDownload' /&gt;" Guid="0babe7e9-59df-4705-aa8f-7b47b82c7c3d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Verified Frontier Programs*' url='https://www.kaggle.com/datasets*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="1477, 206, 18, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='file_download' parentid='site-content' tag='SPAN' type='' class='google-symbols notranslate MuiIcon-root MuiIcon-fontSizeMedium notranslate css-pubj0j' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:text='file_download' /&gt;" Guid="a7d932f1-aae4-4292-8d49-6852b1b4cdac" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a32a1a0583f549997d5233171dbc1171.jpg" xmlns="">0mDwq1umwYU6Nftb0BE3C2g</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
